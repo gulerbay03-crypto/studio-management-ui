@@ -31,3 +31,6 @@ export const trainers = [
   "Aslı",
   "Berk"
 ];
+export const sessions = [
+  { id: 1, time: '17.00', lesson: 'Reformer', room: 'Salon 1', trainer: 'Ece' }
+];
