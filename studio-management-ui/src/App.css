@@ -1,32 +1,13 @@
-body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  background: #f5f5f5;
-  color: #172b23;
+.panel-layout { display: flex; gap: 24px; }
+.panel-body { flex: 1; min-width: 0; }
+.sidebar { display: flex; gap: 12px;
+  flex-direction: column; }
+@media (max-width: 700px) {
+  .panel-layout { flex-direction: column; }
+  .sidebar { flex-direction: row;
+    flex-wrap: wrap; }
 }
 
-.dashboard {
-  width: min(92%, 960px);
-  margin: 40px auto;
-}
-
-.stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.stats article {
-  flex: 1 1 150px;
-  padding: 16px;
-  border-radius: 12px;
-  background: #ffffff;
-}
-
-.stats strong {
-  font-size: 2rem
-}
-
-
-
-
+/* flexbox  panel-loyout un iki doğrudan child ögesini geniş ekranda yan yana yerleştirir.
+/* gap aradaki mesafedir. panel-body boş alanı alır mean width : 0 onun küçülebilmesine izin verir. daha önce scheduel overflow - x : auto geniiş tablonun kendi alanında kaymasına yardımcı olur
+/* hazır bir yerleşimi olanlar iki farklı düzeni üst üste eklemek yerine kendi class ve kuralllarıyla aynı davranışı koruyabilir.
