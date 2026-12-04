@@ -1,3 +1,18 @@
+.panel-layout{
+  display: flex;
+  gap:24px;
+}
+.panel-body{
+  display: flex;
+  gap:12px;
+}
+.sidebar{
+  display:flex;
+  gap:12px;
+}
+.sidebar{
+  flex-direction: column;
+}
 .panel-layout { display: flex; gap: 24px; }
 .panel-body { flex: 1; min-width: 0; }
 .sidebar { display: flex; gap: 12px;
